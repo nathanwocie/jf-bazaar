@@ -1,0 +1,15 @@
+# Fichiers fabriqués par la compilation
+bin/
+obj/
+
+# Fichiers de l'éditeur
+.vs/
+.vscode/
+*.user
+
+# Résultats de tests
+TestResults/
+
+# Fichiers de configuration locaux (ils peuvent contenir des mots de passe !)
+appsettings.Development.json
+.env
